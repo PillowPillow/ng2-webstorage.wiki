@@ -46,7 +46,7 @@ export class AppModule { }
 
 You can either use the `{Local,Session}StorageService` services or `{Local,Session}Storage` decorators to manage and observe your data.
 
-With the **service**, it looks like this:
+With the **services**, it looks like this:
 ```ts
 import {Component, OnInit} from '@angular/core';
 import {LocalStorageService} from 'ngx-webstorage';
