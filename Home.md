@@ -13,7 +13,9 @@ Choose the version corresponding to your Angular version:
 
  [Angular](https://angular.io)     | ngx-webstorage
  ----------- | -------------------
- 8           | 4.x+   
+ 10           | 6.x+   
+ 9           | 5.x   
+ 8           | 4.x   
  7           | 3.x               
  5,6         | 2.x                
 
